@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "E": "vehicle:gold_electric_engine",
+    "U": "#c:gems/diamond"
+  },
+  "pattern": [
+    " U ",
+    "UEU",
+    " U "
+  ],
+  "result": {
+    "id": "vehicle:diamond_electric_engine"
+  },
+  "show_notification": true
+}

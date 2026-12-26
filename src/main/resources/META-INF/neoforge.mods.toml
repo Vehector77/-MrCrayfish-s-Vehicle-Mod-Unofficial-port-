@@ -1,0 +1,36 @@
+modLoader="javafml"
+loaderVersion="[1,)"
+license="GNU General Public License 3.0"
+issueTrackerURL="https://github.com/MrCrayfish/MrCrayfishVehicleMod/issues"
+
+[[mods]]
+modId="vehicle"
+version="0.46.1-26.2"
+displayName="MrCrayfish's Vehicle Mod"
+displayURL="https://mrcrayfish.com/mods?id=vehicle"
+logoFile="vehicle_mod.png"
+credits="Phylogeny https://github.com/Phylogeny; Originally by MrCrayfish. Unofficial 26.2 NeoForge port by Vegetta777hector"
+authors="MrCrayfish, Vegetta777hector (unofficial 26.2 NeoForge port)"
+description='''Unofficial 26.2 NeoForge port by Vegetta777hector. Original mod by MrCrayfish. A mod that adds vehicles into Minecraft.'''
+
+# Access transformer (uses Mojang-mapped names on NeoForge)
+[[accessTransformers]]
+file="META-INF/accesstransformer.cfg"
+
+# Mixin configuration
+[[mixins]]
+config="vehicle.mixins.json"
+
+[[dependencies.vehicle]]
+    modId="neoforge"
+    type="required"
+    versionRange="[26.2.0,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.vehicle]]
+    modId="minecraft"
+    type="required"
+    versionRange="[26.2]"
+    ordering="NONE"
+    side="BOTH"

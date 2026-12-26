@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": "minecraft:netherite_ingot",
+  "base": "vehicle:diamond_small_engine",
+  "result": {
+    "id": "vehicle:netherite_small_engine"
+  },
+  "template": "minecraft:netherite_upgrade_smithing_template"
+}

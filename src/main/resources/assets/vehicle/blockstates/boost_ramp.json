@@ -1,0 +1,12 @@
+{
+  "variants": {
+    "facing=north,stacked=false": { "model": "vehicle:block/boost_ramp", "y": 180 },
+    "facing=east,stacked=false":  { "model": "vehicle:block/boost_ramp", "y": 270 },
+    "facing=south,stacked=false": { "model": "vehicle:block/boost_ramp", "y": 0 },
+    "facing=west,stacked=false":  { "model": "vehicle:block/boost_ramp", "y": 90 },
+    "facing=north,stacked=true":  { "model": "vehicle:block/boost_ramp_stacked", "y": 180 },
+    "facing=east,stacked=true":   { "model": "vehicle:block/boost_ramp_stacked", "y": 270 },
+    "facing=south,stacked=true":  { "model": "vehicle:block/boost_ramp_stacked", "y": 0 },
+    "facing=west,stacked=true":   { "model": "vehicle:block/boost_ramp_stacked", "y": 90 }
+  }
+}

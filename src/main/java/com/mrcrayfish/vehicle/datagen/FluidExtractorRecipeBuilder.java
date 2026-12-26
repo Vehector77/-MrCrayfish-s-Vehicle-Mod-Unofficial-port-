@@ -1,0 +1,31 @@
+package com.mrcrayfish.vehicle.datagen;
+
+import com.mrcrayfish.vehicle.crafting.FluidEntry;
+import com.mrcrayfish.vehicle.crafting.FluidExtractorRecipe;
+import net.minecraft.data.recipes.RecipeOutput;
+import net.minecraft.resources.Identifier;
+import net.minecraft.world.item.crafting.Ingredient;
+import net.minecraft.world.item.crafting.Recipe;
+
+public class FluidExtractorRecipeBuilder {
+    private final Ingredient ingredient;
+    private final FluidEntry entry;
+
+    public FluidExtractorRecipeBuilder(Ingredient ingredient, FluidEntry entry) {
+        this.ingredient = ingredient;
+        this.entry = entry;
+    }
+
+    public static FluidExtractorRecipeBuilder extracting(Ingredient ingredient, FluidEntry entry) {
+        return new FluidExtractorRecipeBuilder(ingredient, entry);
+    }
+
+    public void save(RecipeOutput output, String name) {
+        this.save(output, Identifier.parse((String)name));
+    }
+
+    public void save(RecipeOutput output, Identifier id) {
+        output.accept(id, (Recipe)new FluidExtractorRecipe(this.ingredient.getItems()[0], this.entry), null);
+    }
+}
+

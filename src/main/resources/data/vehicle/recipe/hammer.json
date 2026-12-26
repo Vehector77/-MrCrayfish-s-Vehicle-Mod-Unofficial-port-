@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "G": "#c:ingots/gold",
+    "I": "#c:ingots/iron",
+    "W": "minecraft:black_wool"
+  },
+  "pattern": [
+    "III",
+    " G ",
+    " W "
+  ],
+  "result": {
+    "id": "vehicle:hammer"
+  },
+  "show_notification": true
+}

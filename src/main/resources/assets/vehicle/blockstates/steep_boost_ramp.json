@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "vehicle:block/steep_boost_ramp", "y": 180 },
+    "facing=east":  { "model": "vehicle:block/steep_boost_ramp", "y": 270 },
+    "facing=south": { "model": "vehicle:block/steep_boost_ramp", "y": 0 },
+    "facing=west":  { "model": "vehicle:block/steep_boost_ramp", "y": 90 }
+  }
+}
