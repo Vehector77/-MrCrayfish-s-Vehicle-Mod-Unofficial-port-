@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "I": "#c:ingots/gold",
+    "W": "minecraft:black_wool"
+  },
+  "pattern": [
+    "WII"
+  ],
+  "result": {
+    "id": "vehicle:key"
+  },
+  "show_notification": true
+}

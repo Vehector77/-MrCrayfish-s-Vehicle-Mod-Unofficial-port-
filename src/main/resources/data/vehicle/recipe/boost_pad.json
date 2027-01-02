@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "G": "minecraft:black_concrete",
+    "I": "#c:ingots/iron",
+    "L": "minecraft:lime_concrete",
+    "P": "minecraft:powered_rail",
+    "R": "minecraft:redstone"
+  },
+  "pattern": [
+    "LGL",
+    "PRP",
+    "III"
+  ],
+  "result": {
+    "count": 4,
+    "id": "vehicle:boost_pad"
+  },
+  "show_notification": true
+}

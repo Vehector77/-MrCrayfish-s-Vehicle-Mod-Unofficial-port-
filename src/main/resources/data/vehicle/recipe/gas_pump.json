@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "F": "vehicle:fuel_drum",
+    "G": "#c:ingots/gold",
+    "I": "#c:ingots/iron",
+    "P": "vehicle:fluid_pump",
+    "R": "minecraft:redstone_block"
+  },
+  "pattern": [
+    "IRI",
+    "GPG",
+    "IFI"
+  ],
+  "result": {
+    "id": "vehicle:gas_pump"
+  },
+  "show_notification": true
+}

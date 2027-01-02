@@ -1,0 +1,22 @@
+{
+  "type": "vehicle:workstation",
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "refurbished_furniture"
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "count": 1,
+      "item": "refurbished_furniture:red_sofa"
+    },
+    {
+      "count": 8,
+      "tag": "c:ingots/iron"
+    }
+  ],
+  "vehicle": "vehicle:couch"
+}

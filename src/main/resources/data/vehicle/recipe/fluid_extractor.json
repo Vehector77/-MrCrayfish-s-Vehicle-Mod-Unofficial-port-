@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "E": "vehicle:iron_electric_engine",
+    "G": "#c:glass_blocks",
+    "I": "#c:ingots/iron",
+    "P": "minecraft:piston",
+    "R": "minecraft:redstone_block"
+  },
+  "pattern": [
+    "III",
+    "GPR",
+    "IEI"
+  ],
+  "result": {
+    "id": "vehicle:fluid_extractor"
+  },
+  "show_notification": true
+}

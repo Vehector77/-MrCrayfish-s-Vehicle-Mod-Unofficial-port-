@@ -1,0 +1,8 @@
+{
+	"parent": "vehicle:block/fuel_drum",
+	"render_type": "cutout",
+	"textures": {
+		"fuel_drum": "vehicle:model/industrial_fuel_drum",
+		"particle": "vehicle:model/industrial_fuel_drum"
+	}
+}

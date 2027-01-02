@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "O": "minecraft:orange_concrete",
+    "W": "minecraft:white_concrete"
+  },
+  "pattern": [
+    "O",
+    "W",
+    "O"
+  ],
+  "result": {
+    "count": 8,
+    "id": "vehicle:traffic_cone"
+  },
+  "show_notification": true
+}

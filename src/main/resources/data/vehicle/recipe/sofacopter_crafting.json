@@ -1,0 +1,30 @@
+{
+  "type": "vehicle:workstation",
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "refurbished_furniture"
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "count": 1,
+      "item": "refurbished_furniture:red_sofa"
+    },
+    {
+      "count": 16,
+      "tag": "c:ingots/iron"
+    },
+    {
+      "count": 4,
+      "item": "vehicle:panel"
+    },
+    {
+      "count": 4,
+      "item": "minecraft:redstone"
+    }
+  ],
+  "vehicle": "vehicle:sofacopter"
+}

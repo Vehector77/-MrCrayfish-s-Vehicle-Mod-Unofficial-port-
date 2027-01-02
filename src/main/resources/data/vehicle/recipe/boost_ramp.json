@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": "vehicle:boost_pad",
+    "C": "minecraft:gray_concrete"
+  },
+  "pattern": [
+    "  B",
+    " BC",
+    "CCC"
+  ],
+  "result": {
+    "count": 2,
+    "id": "vehicle:boost_ramp"
+  },
+  "show_notification": true
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "vehicle",
+  "version": "${version}",
+  "name": "MrCrayfish's Vehicle Mod",
+  "description": "Unofficial Fabric 26.2 port of MrCrayfish's Vehicle Mod by Vegetta777hector.",
+  "authors": [
+    "MrCrayfish",
+    "Vegetta777hector"
+  ],
+  "license": "GPL-3.0-only",
+  "icon": "vehicle_mod.png",
+  "accessWidener": "vehicle.accesswidener",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.mrcrayfish.vehicle.VehicleMod"
+    ],
+    "client": [
+      "com.mrcrayfish.vehicle.client.ClientHandler"
+    ],
+    "jei_mod_plugin": [
+      "com.mrcrayfish.vehicle.client.jei.VehicleJeiPlugin"
+    ]
+  },
+  "mixins": [
+    "vehicle.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

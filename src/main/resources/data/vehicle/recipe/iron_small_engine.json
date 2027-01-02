@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "F": "minecraft:furnace",
+    "I": "#c:ingots/iron",
+    "P": "vehicle:panel",
+    "R": "minecraft:repeater"
+  },
+  "pattern": [
+    "IRI",
+    "PFP",
+    "IRI"
+  ],
+  "result": {
+    "id": "vehicle:iron_small_engine"
+  },
+  "show_notification": true
+}

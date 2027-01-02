@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": "minecraft:iron_block",
+    "F": "minecraft:furnace",
+    "I": "#c:ingots/iron",
+    "P": "vehicle:panel",
+    "R": "minecraft:redstone"
+  },
+  "pattern": [
+    "BRB",
+    "PFP",
+    "IRI"
+  ],
+  "result": {
+    "id": "vehicle:iron_large_engine"
+  },
+  "show_notification": true
+}

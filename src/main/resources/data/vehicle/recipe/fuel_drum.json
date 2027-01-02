@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": "minecraft:bucket",
+    "I": "#c:ingots/iron",
+    "P": "vehicle:panel"
+  },
+  "pattern": [
+    "III",
+    "PBP",
+    "III"
+  ],
+  "result": {
+    "id": "vehicle:fuel_drum"
+  },
+  "show_notification": true
+}

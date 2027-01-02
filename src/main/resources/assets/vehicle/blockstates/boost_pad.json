@@ -1,0 +1,8 @@
+{
+  "multipart": [
+    { "when": { "facing": "north" }, "apply": { "model": "vehicle:block/boost_pad", "y": 180 } },
+    { "when": { "facing": "east" },  "apply": { "model": "vehicle:block/boost_pad", "y": 270 } },
+    { "when": { "facing": "south" }, "apply": { "model": "vehicle:block/boost_pad", "y": 0 } },
+    { "when": { "facing": "west" },  "apply": { "model": "vehicle:block/boost_pad", "y": 90 } }
+  ]
+}

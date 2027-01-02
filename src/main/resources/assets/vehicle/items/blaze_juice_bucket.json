@@ -1,0 +1,10 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "vehicle:item/blaze_juice_bucket",
+    "tints": [
+      { "type": "minecraft:constant", "value": -1 },
+      { "type": "minecraft:constant", "value": -1668578 }
+    ]
+  }
+}
